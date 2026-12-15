@@ -4539,8 +4539,8 @@ packages:
     resolution: {integrity: sha512-+Owyggi9IxT1ePKGafcI87ubSmxol6smwJ+RAHDQlx9+9cPwFWDiKFFCPuWhr9ignlGpZ9vDQLw67N4dcTVFEA==}
     engines: {node: '>=20'}
 
-  qs@6.15.3:
-    resolution: {integrity: sha512-O9gl3zCl5h5blw1KGUzQKhA5oUXSl8rwUIM5o0S3nCXMliSvy5Dzx7/DJcI+SwgICv+IneSZwhBh1oSyEHA71A==}
+  qs@6.15.5:
+    resolution: {integrity: sha512-dmxWJRhqX480YWMlVsmoEfCrYHEC2uf4jaZCH5V7sKUEJq/rUjD/0v2LIOrGRZqysRf6zgfaELNOFmPfiJYxUg==}
     engines: {node: '>=0.6'}
 
   queue-microtask@1.2.3:
@@ -8199,7 +8199,7 @@ snapshots:
       http-errors: 2.0.1
       iconv-lite: 0.4.24
       on-finished: 2.4.1
-      qs: 6.15.3
+      qs: 6.15.5
       raw-body: 2.5.3
       type-is: 1.6.18
       unpipe: 1.0.0
@@ -8981,7 +8981,7 @@ snapshots:
       parseurl: 1.3.3
       path-to-regexp: 0.1.13
       proxy-addr: 2.0.7
-      qs: 6.15.3
+      qs: 6.15.5
       range-parser: 1.2.1
       safe-buffer: 5.2.1
       send: 0.19.2(supports-color@8.1.1)
@@ -10549,7 +10549,7 @@ snapshots:
     dependencies:
       hookified: 2.2.0
 
-  qs@6.15.3:
+  qs@6.15.5:
     dependencies:
       es-define-property: 1.0.1
       side-channel: 1.1.1
